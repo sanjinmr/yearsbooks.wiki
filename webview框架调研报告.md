@@ -6,25 +6,25 @@
   &emsp;它是一款必须以最新的Chrome45浏览器为基础使用的工具，如果你需要在Android平台上的App中打开网页，它将为用户更好、更快地以更贴近原App的形式显示出来。     
   &emsp;Chrome custom tabs 目前被正式应用在 Chrome 45 浏览器上，而当你在使用 Custom tabs 时，除了它本身的功能之外，你还可以同时使用许多 Chrome 之前就具有的功能，比如可以存储密码、自动填充、便捷搜索。除此之外，Custom tabs 还同 Chrome 使用一样的 cookies，这意味着你可以在使用 Chrome 浏览器时进行无缝连接。举个例子，「如果一个用户之前就在 Chrome 浏览器上登陆过，那么当他通过 App 使用 Custom tabs 时，他将会自动登陆该账户。」   
   &emsp;Chrome custom tabs 对开发者们来说，使用也并不十分麻烦，只需更改现有视图内容的一些参数而已，进行基本的融合也只需要额外的几行代码；并且 Custom Tabs Support Library 也可以帮助你更轻松地完成这些复杂的融合程序。   
-     如果你是一个 Android 平台的开发者，并且对 Chrome custom tabs 也感兴趣的话，那就来试试吧，它支持任何一个可运行 Chrome 45 的 Android 版本。开发者手册在此：[developer url](https://developer.chrome.com/multidevice/android/customtabs)。    
+  &emsp;如果你是一个 Android 平台的开发者，并且对 Chrome custom tabs 也感兴趣的话，那就来试试吧，它支持任何一个可运行 Chrome 45 的 Android 版本。开发者手册在此：[developer url](https://developer.chrome.com/multidevice/android/customtabs)。    
 
 ### 二、Crosswalk Project Web
 
-  Crosswalk是一款开源的Web引擎，其基于 Chromium/Blink 的应用运行环境。采用Chromium内核并持续更新维护，使基于Crosswalk的Web应用充分享有Chromium的功能与性能优势，以及较好的平台一致性. 同时，支持最新的H5的API(WebGL，WebAudio，WebRTC，Gamepad，WebSocket，Presentation等)。并且在低端Android设备上也能流畅运行。</br>
-  Crosswalk Crosswalk是一款开源的Web引擎，其基于 Chromium/Blink的应用运行环境，对于混合开发的轻量级应用尤为受欢迎。 它允许Web开发者将他们的应用打包成系统的应用安装包，获得与本地应用一致的体验。</br>
-  同时也支持多个应用同时使用一个Crosswalk库的共享模式，仅当应用第一次启动并且发现系统还没有相应的Crosswalk库时才提示用户下载安装.目前是大多数情况下开发者将Crosswalk直接嵌入到应用本身。在这种嵌入模式下Web应用开发者可以完全控制Crosswalk的更新。如果将Crosswalk直接嵌入到应用中，你会发现你的apk激增20~50M体积，这一点也是使用时的让人犹豫不决的地方。但是总之，经过测试Crosswalk解决目前我遇到的问题。下面我就着重介绍一下，我在集成Crosswalk的过程中遇到的坑。至于具体集成的过程，已经有大神写的很好的文章了，我在这里就不再赘言。我直接将我参考的博文地址粘到后面。</br>
-官网：https://crosswalk-project.org/。 </br>
-中文官网：https://crosswalk-project.org/index_zh.html </br>
-教程：</br>
-Crosswalk 开发浅析，忘掉那些Webview的坑 </br>
-Crosswalk 集成到 Android Studio </br>
-Crosswalk基本用法示例(Demo) </br>
-android高性能webview之crosswalk </br>
-放弃WebView，使用Crosswalk做富文本编辑器 </br>
-可能会遇见坑： </br>
-a、最低版本要求16 </br>
-b、点击查看最新Crosswalk版本。 </br>
-c、由于增加了apk体积，可能会需要瘦身（分开加载动态库），但是woobo是自己的产品，暂时可以忽略这个问题 </br>
+  &emsp;Crosswalk是一款开源的Web引擎，其基于 Chromium/Blink 的应用运行环境。采用Chromium内核并持续更新维护，使基于Crosswalk的Web应用充分享有Chromium的功能与性能优势，以及较好的平台一致性. 同时，支持最新的H5的API(WebGL，WebAudio，WebRTC，Gamepad，WebSocket，Presentation等)。并且在低端Android设备上也能流畅运行。   
+  &emsp;Crosswalk Crosswalk是一款开源的Web引擎，其基于 Chromium/Blink的应用运行环境，对于混合开发的轻量级应用尤为受欢迎。 它允许Web开发者将他们的应用打包成系统的应用安装包，获得与本地应用一致的体验。   
+  &emsp;同时也支持多个应用同时使用一个Crosswalk库的共享模式，仅当应用第一次启动并且发现系统还没有相应的Crosswalk库时才提示用户下载安装.目前是大多数情况下开发者将Crosswalk直接嵌入到应用本身。在这种嵌入模式下Web应用开发者可以完全控制Crosswalk的更新。如果将Crosswalk直接嵌入到应用中，你会发现你的apk激增20~50M体积，这一点也是使用时的让人犹豫不决的地方。但是总之，经过测试Crosswalk解决目前我遇到的问题。下面我就着重介绍一下，我在集成Crosswalk的过程中遇到的坑。至于具体集成的过程，已经有大神写的很好的文章了，我在这里就不再赘言。我直接将我参考的博文地址粘到后面。   
+官网：https://crosswalk-project.org/   
+中文官网：https://crosswalk-project.org/index_zh.html   
+教程：   
+Crosswalk 开发浅析，忘掉那些Webview的坑   
+Crosswalk 集成到 Android Studio    
+Crosswalk基本用法示例(Demo)   
+android高性能webview之crosswalk    
+放弃WebView，使用Crosswalk做富文本编辑器    
+可能会遇见坑：    
+a、最低版本要求16    
+b、点击查看最新Crosswalk版本。   
+c、由于增加了apk体积，可能会需要瘦身（分开加载动态库），但是woobo是自己的产品，暂时可以忽略这个问题    
 
 ### 三、SuperWebview 
 
