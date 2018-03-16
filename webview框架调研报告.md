@@ -1,13 +1,13 @@
 为了提高webview加载游戏流畅性，对已知的一些框架做了简单调研。调研结果如下：
 
-一、Android 平台新工具— Chrome custom tabs
+### 一、Android 平台新工具— Chrome custom tabs
 
 它是一款必须以最新的Chrome45浏览器为基础使用的工具，如果你需要在Android平台上的App中打开网页，它将为用户更好、更快地以更贴近原App的形式显示出来。
 Chrome custom tabs 目前被正式应用在 Chrome 45 浏览器上，而当你在使用 Custom tabs 时，除了它本身的功能之外，你还可以同时使用许多 Chrome 之前就具有的功能，比如可以存储密码、自动填充、便捷搜索。除此之外，Custom tabs 还同 Chrome 使用一样的 cookies，这意味着你可以在使用 Chrome 浏览器时进行无缝连接。举个例子，「如果一个用户之前就在 Chrome 浏览器上登陆过，那么当他通过 App 使用 Custom tabs 时，他将会自动登陆该账户。」
 Chrome custom tabs 对开发者们来说，使用也并不十分麻烦，只需更改现有视图内容的一些参数而已，进行基本的融合也只需要额外的几行代码；并且 Custom Tabs Support Library 也可以帮助你更轻松地完成这些复杂的融合程序。
 如果你是一个 Android 平台的开发者，并且对 Chrome custom tabs 也感兴趣的话，那就来试试吧，它支持任何一个可运行 Chrome 45 的 Android 版本。开发者手册在此：[developer url](https://developer.chrome.com/multidevice/android/customtabs)
 
-二、Crosswalk Project Web
+## 二、Crosswalk Project Web
 
 Crosswalk是一款开源的Web引擎，其基于 Chromium/Blink 的应用运行环境。采用Chromium内核并持续更新维护，使基于Crosswalk的Web应用充分享有Chromium的功能与性能优势，以及较好的平台一致性. 同时，支持最新的H5的API(WebGL，WebAudio，WebRTC，Gamepad，WebSocket，Presentation等)。并且在低端Android设备上也能流畅运行。
 Crosswalk Crosswalk是一款开源的Web引擎，其基于 Chromium/Blink
@@ -29,8 +29,8 @@ a、最低版本要求16
 b、点击查看最新Crosswalk版本。
 c、由于增加了apk体积，可能会需要瘦身（分开加载动态库），但是woobo是自己的产品，暂时可以忽略这个问题
 
-3）、
-SuperWebview
+# 三、SuperWebview
+
 APICloud 创业公司，靠谱吗？
 SuperWebview查看官方文档，更倾向于web开发，不能直接替换WebView，在选择的过程中直接剔除掉了。
 动设备Webview体验差的整套解决方案。
