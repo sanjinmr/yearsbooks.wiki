@@ -3,7 +3,7 @@
 
 ### 一、Android 平台新工具— Chrome custom tabs
 
-  它是一款必须以最新的Chrome45浏览器为基础使用的工具，如果你需要在Android平台上的App中打开网页，它将为用户更好、更快地以更贴近原App的形式显示出来。<\br>
+  它是一款必须以最新的Chrome45浏览器为基础使用的工具，如果你需要在Android平台上的App中打开网页，它将为用户更好、更快地以更贴近原App的形式显示出来。<br>
   Chrome custom tabs 目前被正式应用在 Chrome 45 浏览器上，而当你在使用 Custom tabs 时，除了它本身的功能之外，你还可以同时使用许多 Chrome 之前就具有的功能，比如可以存储密码、自动填充、便捷搜索。除此之外，Custom tabs 还同 Chrome 使用一样的 cookies，这意味着你可以在使用 Chrome 浏览器时进行无缝连接。举个例子，「如果一个用户之前就在 Chrome 浏览器上登陆过，那么当他通过 App 使用 Custom tabs 时，他将会自动登陆该账户。」</br>
   Chrome custom tabs 对开发者们来说，使用也并不十分麻烦，只需更改现有视图内容的一些参数而已，进行基本的融合也只需要额外的几行代码；并且 Custom Tabs Support Library 也可以帮助你更轻松地完成这些复杂的融合程序。</br>
 如果你是一个 Android 平台的开发者，并且对 Chrome custom tabs 也感兴趣的话，那就来试试吧，它支持任何一个可运行 Chrome 45 的 Android 版本。开发者手册在此：[developer url](https://developer.chrome.com/multidevice/android/customtabs) </br>
