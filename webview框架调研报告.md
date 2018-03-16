@@ -18,7 +18,7 @@
 [android高性能webview之crosswalk](http://blog.csdn.net/zx6733090/article/details/54881644)      
 [放弃WebView，使用Crosswalk做富文本编辑器](http://www.cnblogs.com/ct2011/p/4100132.html)    
  
-补充2、几点说明
+补充2、几点说明   
 a、android系统最低版本要求16    
 b、[点击查看最新Crosswalk版本](https://download.01.org/crosswalk/releases/crosswalk/android/maven2/org/xwalk/xwalk_core_library/)    
 c、由于增加了apk体积，可能会需要瘦身（分开加载动态库），但是woobo是自己的产品，暂时可以忽略这个问题      
