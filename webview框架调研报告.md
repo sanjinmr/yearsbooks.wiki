@@ -43,8 +43,9 @@ c、由于增加了apk体积，可能会需要瘦身（分开加载动态库）�
   &emsp;腾讯浏览服务提供完善的HTML5能力支持。特别是，腾讯浏览服务针对canvas, webGL的渲染能力和性能大大优于传统内核，能够有效支持复杂的HTML5手游（包括基于HTML5的3D, VR类游戏）实现不逊色于Native的性能体验。基于腾讯浏览服务的HTML5游戏可以流畅运行于国内市场占有率领先的HTML5手机游戏渠道，包括手机QQ浏览器页游平台、手机QQ空间玩吧等。   
 
   &emsp;需要注意的是，暂时so包不支持64位处理器，如果需要兼容64位，在64位手机上需要让AP以32位模式运行。
-   
-  &emsp;具体可以参考：http://x5.tencent.com/tbs/guide/sdkInit.html。   
+      
+  &emsp;官方网站：http://x5.tencent.com/tbs/index.html   
+  &emsp;官方集成指导：http://x5.tencent.com/tbs/guide/sdkInit.html   
 
 ### 三、Android 平台新工具— Chrome custom tabs
 
