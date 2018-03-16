@@ -7,7 +7,7 @@ Chrome custom tabs 目前被正式应用在 Chrome 45 浏览器上，而当你�
 Chrome custom tabs 对开发者们来说，使用也并不十分麻烦，只需更改现有视图内容的一些参数而已，进行基本的融合也只需要额外的几行代码；并且 Custom Tabs Support Library 也可以帮助你更轻松地完成这些复杂的融合程序。
 如果你是一个 Android 平台的开发者，并且对 Chrome custom tabs 也感兴趣的话，那就来试试吧，它支持任何一个可运行 Chrome 45 的 Android 版本。开发者手册在此：[developer url](https://developer.chrome.com/multidevice/android/customtabs)
 
-## 二、Crosswalk Project Web
+### 二、Crosswalk Project Web
 
 Crosswalk是一款开源的Web引擎，其基于 Chromium/Blink 的应用运行环境。采用Chromium内核并持续更新维护，使基于Crosswalk的Web应用充分享有Chromium的功能与性能优势，以及较好的平台一致性. 同时，支持最新的H5的API(WebGL，WebAudio，WebRTC，Gamepad，WebSocket，Presentation等)。并且在低端Android设备上也能流畅运行。
 Crosswalk Crosswalk是一款开源的Web引擎，其基于 Chromium/Blink
@@ -29,15 +29,15 @@ a、最低版本要求16
 b、点击查看最新Crosswalk版本。
 c、由于增加了apk体积，可能会需要瘦身（分开加载动态库），但是woobo是自己的产品，暂时可以忽略这个问题
 
-# 三、SuperWebview
+### 三、SuperWebview
 
 APICloud 创业公司，靠谱吗？
 SuperWebview查看官方文档，更倾向于web开发，不能直接替换WebView，在选择的过程中直接剔除掉了。
 动设备Webview体验差的整套解决方案。
 具体可以参考：http://docs.apicloud.com/Dev-Guide/SuperWebview-guide-for-android。 
 
-4）、
-基于X5内核的WebView —— X5Webview
+### 四、基于X5内核的WebView —— X5Webview
+
 腾讯浏览服务基于腾讯X5内核解决方案（包括内核和云服务），能够有效解决传统移动web技术面临的普遍问题，同时能极大扩展应用(Hybrid App)内浏览场景的服务能力。
 在剔除掉SuperWebview后，就找到了腾讯旗下的基于X5内核的webview（下文称之为X5Webview）。X5Webview有如下优点：
 SDK提供的JAR包约250K 速度快、省流量等 方便快捷的替换原生的WebView。
@@ -46,7 +46,6 @@ SDK提供的JAR包约250K 速度快、省流量等 方便快捷的替换原生�
 暂时so包不支持64位处理器，如果需要兼容64位，在64位手机上需要让AP以32位模式运行
 具体可以参考：http://x5.tencent.com/tbs/guide/sdkInit.html。
 
-5）、
-ChromiumView貌似不再维护了
+### 五、ChromiumView似乎不再维护了 调研结果暂略
 
 总结：目前看好的两种框架为：Crosswalk和腾讯X5内核。
