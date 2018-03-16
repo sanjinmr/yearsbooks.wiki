@@ -29,20 +29,19 @@ c、由于增加了apk体积，可能会需要瘦身（分开加载动态库）�
 
 ### 三、SuperWebview 
 
-APICloud 创业公司，靠谱吗？ </br>
-SuperWebview查看官方文档，更倾向于web开发，不能直接替换WebView，在选择的过程中直接剔除掉了。 </br>
-动设备Webview体验差的整套解决方案。 </br>
-具体可以参考：http://docs.apicloud.com/Dev-Guide/SuperWebview-guide-for-android。 </br>
+  &emsp;APICloud 创业公司，靠谱程度有待观察。   
+  &emsp;SuperWebview查看官方文档，更倾向于web开发，不能直接替换WebView，在选择的过程中直接剔除掉了。   
+  &emsp;具体可以参考：http://docs.apicloud.com/Dev-Guide/SuperWebview-guide-for-android。   
 
 ### 四、基于X5内核的WebView —— X5Webview
 
-腾讯浏览服务基于腾讯X5内核解决方案（包括内核和云服务），能够有效解决传统移动web技术面临的普遍问题，同时能极大扩展应用(Hybrid App)内浏览场景的服务能力。 </br>
-在剔除掉SuperWebview后，就找到了腾讯旗下的基于X5内核的webview（下文称之为X5Webview）。X5Webview有如下优点：</br>
-SDK提供的JAR包约250K 速度快、省流量等 方便快捷的替换原生的WebView。</br>
-初见时十分高兴，遂将项目中部分原生的WebView替换为X5WebView。并在公司的大部分机型上进行测试，效果还是比较满意的。但是有如下缺点： app启动后需要初始化，有时候X5内核没有初始化完成就需要打开H5页面就会造成页面打不开。但是初次初始化完成后，app启动初始化时间就很短了。
-后来还是决定替换X5Webview，因为当时某些机型又出现H5页面无法打开的状况。用原生的webview反倒是可以显示。后登陆其官网寻找问题，也没有及时得到解答。app初始化需要下载X5内核也是一大弊病，目前我没有找到将X5内核内置到app中的方法，导致有时第一次下载App时可能体验不是很好，尤其是当app H5页面较多时更是突出。</br>
-暂时so包不支持64位处理器，如果需要兼容64位，在64位手机上需要让AP以32位模式运行 </br>
-具体可以参考：http://x5.tencent.com/tbs/guide/sdkInit.html。 </br>
+  &emsp;腾讯浏览服务基于腾讯X5内核解决方案（包括内核和云服务），能够有效解决传统移动web技术面临的普遍问题，同时能极大扩展应用(Hybrid App)内浏览场景的服务能力。   
+  &emsp;在剔除掉SuperWebview后，就找到了腾讯旗下的基于X5内核的webview（下文称之为X5Webview）。X5Webview有如下优点：   
+  &emsp;SDK提供的JAR包约250K 速度快、省流量等 方便快捷的替换原生的WebView。   
+  &emsp;初见时十分高兴，遂将项目中部分原生的WebView替换为X5WebView。并在公司的大部分机型上进行测试，效果还是比较满意的。但是有如下缺点： app启动后需要初始化，有时候X5内核没有初始化完成就需要打开H5页面就会造成页面打不开。但是初次初始化完成后，app启动初始化时间就很短了。   
+  &emsp;后来还是决定替换X5Webview，因为当时某些机型又出现H5页面无法打开的状况。用原生的webview反倒是可以显示。后登陆其官网寻找问题，也没有及时得到解答。app初始化需要下载X5内核也是一大弊病，目前我没有找到将X5内核内置到app中的方法，导致有时第一次下载App时可能体验不是很好，尤其是当app H5页面较多时更是突出。  
+  &emsp;暂时so包不支持64位处理器，如果需要兼容64位，在64位手机上需要让AP以32位模式运行。   
+  &emsp;具体可以参考：http://x5.tencent.com/tbs/guide/sdkInit.html。   
 
 ### 五、ChromiumView似乎不再维护了 调研结果暂略
 
